@@ -1,0 +1,3 @@
+<img align="right" width="100" height="100" src="https://f4.bcbits.com/img/0014073337_21.jpg">
+
+**Tribes of Moonside** is a subsidiary of the umbrella project, Moonside.  _Tribes_ seeks to include musicians from within and without its own locale, providing a simple and accessible format for approaching and sharing in the psychedelic music-making experience.  This project is distinguished by a rapid improvisation in music and method, facilitating an enormous potential for live performance and sporadic collaboration.
